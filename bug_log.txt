@@ -1,0 +1,11 @@
+IndentationError: expected an indented block
+Cause: wrote a colon but didn't indent the next line.
+Fix: pressed Tab at the start of the line.
+
+NameError: name 'result' is not defined
+Cause: no if/elif branch matched, so result was never created.
+Fix: added an else branch so every case is handled.
+
+Print inside vs outside a loop
+Cause: print was not indented, so it ran once after the loop.
+Fix: indented it to match the lines inside the loop.
