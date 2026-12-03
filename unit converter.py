@@ -10,12 +10,12 @@ if choice == "1":
     print("result:", value,"°C =", round(result, 2), "°F")
 elif choice == "2":
     result = value / 25.4
-    print("result:", value,"mm", round(result, 2),"in")
+    print("result:", value,"mm =", round(result, 2),"in")
 elif choice == "3":
     result = value / 4.44822
-    print("result:",value,"N", round(result, 2),"lbf")
+    print("result:",value,"N =", round(result, 2),"lbf")
 elif choice == "4":
     result = value * 2.20462
-    print("result:",value,"kg", round(result, 2),"lb")
+    print("result:",value,"kg =", round(result, 2),"lb")
 else:
     print("invalid choice")

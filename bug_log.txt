@@ -9,3 +9,5 @@ Fix: added an else branch so every case is handled.
 Print inside vs outside a loop
 Cause: print was not indented, so it ran once after the loop.
 Fix: indented it to match the lines inside the loop.
+
+TypeError: '<' not supported between instances of 'list' and 'int'
